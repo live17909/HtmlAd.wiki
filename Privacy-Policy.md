@@ -34,4 +34,4 @@ The terms of this Privacy Policy will govern the use of the Service and any info
 
 5,Other Questions?
 
-If you have any questions (or comments) concerning this Privacy Policy, you are most welcomed to send us an email to the following address: hanwudadi2017@163.com, and we will make an effort to reply within a reasonable timeframe.
+If you have any questions (or comments) concerning this Privacy Policy, you are most welcomed to send us an email to the following address: yuhong950808@gmail.com, and we will make an effort to reply within a reasonable timeframe.
